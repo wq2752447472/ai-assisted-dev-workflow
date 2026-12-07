@@ -126,14 +126,14 @@ templates, completion-report formats, and a one-page quick reference.*
 ## Version history
 
 The full guide (originally written in Chinese) evolved through four versions,
-kept in [`versions/`](versions/) to show the thinking process:
+kept alongside this README to show the thinking process:
 
 | Version | What changed |
 |---|---|
-| [V1.0](versions/guide-v1.0.pdf) | Initial 11-step development process and 8 design axes |
-| [V1.1](versions/guide-v1.1.pdf) | Refinements to the process |
-| [V2.0](versions/guide-v2.0.pdf) | Added the control axis: AI collaboration and engineering governance (roles, scope control, agent permissions, verification, learning mechanism) |
-| [V2.1](versions/guide-v2.1.pdf) | Added task tiers (light / standard / heavy), gate-to-step mapping, and a ready-to-use `AGENTS.md` |
+| [V1.0](guide-v1.0.pdf) | Initial 11-step development process and 8 design axes |
+| [V1.1](guide-v1.1.pdf) | Refinements to the process |
+| [V2.0](guide-v2.0.pdf) | Added the control axis: AI collaboration and engineering governance (roles, scope control, agent permissions, verification, learning mechanism) |
+| [V2.1](guide-v2.1.pdf) | Added task tiers (light / standard / heavy), gate-to-step mapping, and a ready-to-use `AGENTS.md` |
 
 [`AGENTS.md`](AGENTS.md) is the distilled rule set I drop into project roots so
 every AI tool follows the same boundaries.
